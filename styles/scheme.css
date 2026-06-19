@@ -1,0 +1,117 @@
+/* Задание 04: схема */
+
+#scheme {
+  overflow-x: auto;
+  background: var(--dark);
+}
+
+.scheme {
+  position: relative;
+  width: 985px;
+  height: 700px;
+  color: #000;
+}
+
+.scheme svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.scheme__lines path {
+  fill: none;
+  stroke: #acb0b5;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.scheme marker path {
+  fill: #acb0b5;
+}
+
+.scheme__arrow {
+  marker-end: url("#scheme-arrow");
+}
+
+.node {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  width: 200px;
+  min-height: 42px;
+  place-items: center;
+  padding: 7px 12px;
+  background: #fff;
+  color: #070707;
+  font-size: 16px;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.node--alliksaar {
+  left: 22px;
+  top: 60px;
+}
+
+.node--du {
+  left: 742px;
+  top: 50px;
+}
+
+.node--anastasia {
+  left: 742px;
+  top: 132px;
+}
+
+.node--stanislav {
+  left: 142px;
+  top: 193px;
+}
+
+.node--alexander {
+  left: 742px;
+  top: 204px;
+}
+
+.node--ludmila {
+  left: 262px;
+  top: 275px;
+}
+
+.node--olga {
+  left: 262px;
+  top: 357px;
+}
+
+.node--dmitry {
+  left: 742px;
+  top: 357px;
+}
+
+.node--kristina {
+  left: 742px;
+  top: 422px;
+}
+
+.node--maxim {
+  left: 742px;
+  top: 487px;
+}
+
+.node--sergey {
+  left: 262px;
+  top: 540px;
+}
+
+.node--igor {
+  left: 142px;
+  top: 602px;
+}
+
+.node--anton {
+  left: 142px;
+  top: 662px;
+}
+

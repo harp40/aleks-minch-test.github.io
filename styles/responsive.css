@@ -1,0 +1,76 @@
+/* Адаптивные правки */
+
+@media (max-width: 980px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    height: auto;
+    padding: 18px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .button-matrix {
+    grid-template-columns: repeat(3, max-content);
+  }
+
+}
+
+@media (max-width: 720px) {
+  .content {
+    padding-inline: 12px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .article__grid,
+  .black-page-card,
+  .black-page-card {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 6px;
+    padding-right: 0;
+  }
+
+  .form-row > span:first-child,
+  .form-row > div:first-child {
+    flex-basis: auto;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .form-row > div[aria-hidden="true"] {
+    display: none;
+  }
+
+  .button-matrix {
+    grid-template-columns: repeat(2, max-content);
+  }
+
+}
+
+@media (max-width: 480px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .button-matrix {
+    grid-template-columns: 1fr;
+  }
+
+  .button-matrix .button,
+  .button-actions .button {
+    width: 100%;
+  }
+
+}

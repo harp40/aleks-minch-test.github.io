@@ -1,0 +1,47 @@
+/* Задание 01: текст */
+
+.article {
+  max-width: 900px;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.article h3,
+.article h4 {
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+
+.article blockquote {
+  margin: 28px 0;
+  padding: 20px 24px;
+  border-left: 6px solid #f7c846;
+  background: #fff5c8;
+}
+
+.article__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.article table {
+  width: 100%;
+  margin-top: 28px;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.article caption {
+  margin-bottom: 8px;
+  color: var(--muted);
+  text-align: left;
+}
+
+.article th,
+.article td {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  text-align: left;
+}
+

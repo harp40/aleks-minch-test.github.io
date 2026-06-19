@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тестовые задания 1.0.1</title>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/text.css">
+  <link rel="stylesheet" href="styles/form.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <link rel="stylesheet" href="styles/scheme.css">
+  <link rel="stylesheet" href="styles/showcase.css">
+  <link rel="stylesheet" href="styles/black-page.css">
+  <link rel="stylesheet" href="styles/beauty.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Разделы задания">
+      <div class="brand">
+        <h1>Тестовые задания</h1>
+      </div>
+
+      <nav class="steps" aria-label="Навигация по заданиям">
+        <button class="steps__item is-active" type="button" data-target="text">01 Текст</button>
+        <button class="steps__item" type="button" data-target="form">02 Форма</button>
+        <button class="steps__item" type="button" data-target="buttons">03 Кнопки</button>
+        <button class="steps__item" type="button" data-target="scheme">04 Схема</button>
+        <button class="steps__item" type="button" data-target="showcase">05 Витрина</button>
+        <button class="steps__item" type="button" data-target="black">06 Чёрная страница</button>
+        <button class="steps__item" type="button" data-target="beauty">07 Красота</button>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section class="panel is-active" id="text" aria-labelledby="text-title">
+        <div class="panel__header">
+          <p class="eyebrow">Задание 01</p>
+          <h2 id="text-title">Произвольный текст</h2>
+        </div>
+
+        <article class="article">
+          <h3>Памятка для аккуратной вёрстки</h3>
+          <p>
+            Хорошая страница начинается с понятной структуры. Заголовки помогают
+            сканировать содержание, списки разбивают длинные мысли, а таблицы
+            подходят для сравнения однотипных данных.
+          </p>
+
+          <blockquote>
+            Семантика не делает интерфейс красивым сама по себе, но делает его
+            понятным браузеру, поисковику и человеку с ассистивными технологиями.
+          </blockquote>
+
+          <div class="article__grid">
+            <section>
+              <h4>Что проверять</h4>
+              <ol>
+                <li>Логический порядок заголовков.</li>
+                <li>Связанные подписи у полей формы.</li>
+                <li>Фокус и состояния у интерактивных элементов.</li>
+              </ol>
+            </section>
+
+            <section>
+              <h4>Полезные элементы</h4>
+              <ul>
+                <li><mark>mark</mark> для смыслового выделения.</li>
+                <li><code>code</code> для имён классов и команд.</li>
+                <li><abbr title="Accessible Rich Internet Applications">ARIA</abbr> там, где HTML не хватает.</li>
+              </ul>
+            </section>
+          </div>
+
+          <table>
+            <caption>Мини-чеклист качества</caption>
+            <thead>
+              <tr>
+                <th scope="col">Критерий</th>
+                <th scope="col">Признак готовности</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Адаптивность</th>
+                <td>Макет не ломается на узком экране.</td>
+              </tr>
+              <tr>
+                <th scope="row">Состояния</th>
+                <td>Есть hover, focus, active и disabled.</td>
+              </tr>
+              <tr>
+                <th scope="row">Аккуратность</th>
+                <td>Код читается без лишних комментариев и мусора.</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <section class="panel" id="form" aria-labelledby="form-title">
+        <div class="panel__header">
+          <p class="eyebrow">Задание 02</p>
+          <h2 id="form-title">Форма</h2>
+        </div>
+
+        <form class="task-form" action="#" method="post">
+          <div class="form-head">
+            <h3>Заполните поля</h3>
+            <span>ну пожалуйста</span>
+          </div>
+
+          <section class="form-section">
+            <div class="form-row">
+              <div aria-hidden="true"></div>
+              <h4>Основное</h4>
+            </div>
+            <label class="form-row">
+              <span>Имя</span>
+              <input type="text" name="name" placeholder="по паспорту">
+            </label>
+            <label class="form-row">
+              <span>Цвет вашего настроения</span>
+              <input type="color" name="mood" value="#0000ff">
+            </label>
+          </section>
+
+          <section class="form-section form-section--yellow">
+            <div class="form-row">
+              <div aria-hidden="true"></div>
+              <h4>Дополнительное</h4>
+            </div>
+            <label class="form-row">
+              <span>Комментарий</span>
+              <textarea name="comment" rows="4" placeholder="Напишите хоть что-нибудь. Если хотите, конечно."></textarea>
+            </label>
+          </section>
+
+          <div class="form-section form-actions">
+            <div class="form-row">
+              <div aria-hidden="true"></div>
+              <label>
+                <input type="radio" name="plain-radio">
+                Ну а тут просто полежит радиобатон
+              </label>
+            </div>
+            <div class="form-row">
+              <div aria-hidden="true"></div>
+              <label>
+                <input type="checkbox" name="agreement" checked>
+                Соглашаюсь на всё, что бы вы не придумали и осознаю, что это может означать <a href="#">что угодно</a>
+              </label>
+            </div>
+            <div class="form-row">
+              <div aria-hidden="true"></div>
+              <button class="button button--violet button--large" type="submit">Отправить все мои данные</button>
+            </div>
+            <div class="form-row">
+              <div aria-hidden="true"></div>
+              <output aria-live="polite"></output>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel" id="buttons" aria-labelledby="buttons-title">
+        <div class="panel__header">
+          <p class="eyebrow">Задание 03</p>
+          <h2 id="buttons-title">Кнопки и состояния</h2>
+        </div>
+
+        <div class="button-matrix" aria-label="Варианты кнопок">
+          <button class="button" type="button">Просмотреть</button>
+          <button class="button button--outline button--red" type="button">Просмотреть</button>
+          <button class="button button--solid button--red" type="button">Просмотреть</button>
+          <button class="button button--arrow" type="button">Просмотреть</button>
+          <button class="button button--solid button--green" type="button">Просмотреть</button>
+          <button class="button button--outline button--green" type="button">Просмотреть</button>
+
+          <button class="button" type="button" disabled>Просмотреть</button>
+          <button class="button button--outline button--red" type="button" disabled>Просмотреть</button>
+          <button class="button button--solid button--red" type="button" disabled>Просмотреть</button>
+          <button class="button button--arrow" type="button" disabled>Просмотреть</button>
+          <button class="button button--solid button--green" type="button" disabled>Просмотреть</button>
+          <button class="button button--outline button--green" type="button" disabled>Просмотреть</button>
+        </div>
+
+        <div class="button-actions">
+          <button class="button button--icon" type="button"><span aria-hidden="true">&#9998;</span> Редактировать</button>
+          <button class="button button--icon" type="button"><span aria-hidden="true">&#8679;</span> Выгрузить в Excel</button>
+          <button class="button button--icon" type="button"><span aria-hidden="true">&#10005;</span> Удалить список</button>
+          <button class="button button--icon" type="button"><span aria-hidden="true">&#9113;</span> Распечатать</button>
+          <button class="button button--icon" type="button"><span aria-hidden="true">&#8681;</span> Загрузить из файла</button>
+        </div>
+      </section>
+
+      <section class="panel" id="scheme" aria-labelledby="scheme-title">
+        <div class="panel__header panel__header--dark">
+          <p class="eyebrow">Задание 04</p>
+          <h2 id="scheme-title">Масоны Самсона</h2>
+        </div>
+
+        <div class="scheme" role="img" aria-label="Иерархическая схема Масоны Самсона">
+          <svg viewBox="0 0 985 700" aria-hidden="true" focusable="false">
+            <defs>
+              <marker id="scheme-arrow" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0 0L6 3L0 6" />
+              </marker>
+            </defs>
+            <g class="scheme__lines">
+              <path class="scheme__arrow" d="M742 83H222" />
+              <path d="M118 83V675" />
+              <path class="scheme__arrow" d="M118 225V102" />
+              <path d="M722 83V150H742" />
+              <path class="scheme__arrow" d="M742 225H342" />
+              <path d="M242 225V560" />
+              <path class="scheme__arrow" d="M242 300V252" />
+              <path d="M242 300H262" />
+              <path d="M242 375H262" />
+              <path class="scheme__arrow" d="M742 375H462" />
+              <path d="M722 375V505" />
+              <path d="M722 440H742" />
+              <path d="M722 505H742" />
+              <path d="M942 375H962V505H942" />
+              <path class="scheme__arrow" d="M962 375H942" />
+              <path d="M962 505H942" />
+              <path d="M242 560H262" />
+              <path d="M118 225H142" />
+              <path d="M118 625H142" />
+              <path d="M118 675H142" />
+            </g>
+          </svg>
+
+          <div class="node node--alliksaar">Алликсаар</div>
+          <div class="node node--du">Ду Хаст<br>Вячеславович</div>
+          <div class="node node--anastasia">Анастасия Ширинкина</div>
+          <div class="node node--stanislav">Станислав<br>Клитотехнис</div>
+          <div class="node node--alexander">Александр Троян</div>
+          <div class="node node--ludmila">Людмила<br>Водолазская</div>
+          <div class="node node--olga">Ольга Боргдорф</div>
+          <div class="node node--dmitry">Дмитрий Возигнуй</div>
+          <div class="node node--kristina">Кристина Болтушкина</div>
+          <div class="node node--maxim">Максим Висюлькин</div>
+          <div class="node node--sergey">Сергей Брус</div>
+          <div class="node node--igor">Игорь Зверёк</div>
+          <div class="node node--anton">Антон Строй</div>
+        </div>
+      </section>
+
+      <section class="panel" id="showcase" aria-labelledby="showcase-title">
+        <div class="panel__header">
+          <p class="eyebrow">Задание 05</p>
+          <h2 id="showcase-title">Витрина</h2>
+        </div>
+
+        <div class="showcase-wrap">
+          <div class="showcase" tabindex="0" aria-label="Прокручиваемая витрина товаров">
+            <article class="product">
+              <img src="assets/showcase/amentor-cherry.png" alt="" width="240" height="240">
+              <h3>Набор настольный BESTAR «Amentor»</h3>
+              <p>Из дерева, 8 предметов, двойной лоток, светлая вишня</p>
+            </article>
+            <article class="product">
+              <img src="assets/showcase/canon-red.png" alt="" width="240" height="240">
+              <h3>Набор настольный BESTAR «Canon»</h3>
+              <p>Из дерева, 7 предметов, двойной лоток, красное дерево</p>
+            </article>
+            <article class="product">
+              <img src="assets/showcase/canon-walnut.png" alt="" width="240" height="240">
+              <h3>Набор настольный BESTAR «Canon»</h3>
+              <p>Из дерева, 7 предметов, двойной лоток, орех</p>
+            </article>
+            <article class="product">
+              <img src="assets/showcase/hercules-red.png" alt="" width="240" height="240">
+              <h3>Набор настольный BESTAR «Hercules»</h3>
+              <p>Из дерева, 5 предметов, двойной лоток, красное дерево</p>
+            </article>
+            <article class="product">
+              <img src="assets/showcase/amentor-cherry.png" alt="" width="240" height="240">
+              <h3>Набор настольный BESTAR «Amentor»</h3>
+              <p>Из дерева, 8 предметов, двойной лоток, светлая вишня</p>
+            </article>
+            <article class="product">
+              <img src="assets/showcase/canon-red.png" alt="" width="240" height="240">
+              <h3>Набор настольный BESTAR «Canon»</h3>
+              <p>Из дерева, 7 предметов, двойной лоток, красное дерево</p>
+            </article>
+            <article class="product">
+              <img src="assets/showcase/canon-walnut.png" alt="" width="240" height="240">
+              <h3>Набор настольный BESTAR «Canon»</h3>
+              <p>Из дерева, 7 предметов, двойной лоток, орех</p>
+            </article>
+            <article class="product">
+              <img src="assets/showcase/hercules-red.png" alt="" width="240" height="240">
+              <h3>Набор настольный BESTAR «Hercules»</h3>
+              <p>Из дерева, 5 предметов, двойной лоток, красное дерево</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="black" aria-labelledby="black-title">
+        <div class="panel__header">
+          <p class="eyebrow">Задание 06</p>
+          <h2 id="black-title">Чёрная страница</h2>
+        </div>
+
+        <div class="black-page-card">
+          <div>
+            <h3>Pineapplepen</h3>
+            <p>Исправленная страница лежит отдельно и открывается без сетевых зависимостей.</p>
+            <a class="button button--solid button--green" href="black-page/index.html" target="_blank" rel="noreferrer">Открыть страницу</a>
+          </div>
+          <ul>
+            <li>BMP-фон 45 МБ заменён на локальный JPEG около 1 МБ.</li>
+            <li>Удалены Bootstrap, jQuery и Popper, потому что они не используются.</li>
+            <li>Исправлены viewport, язык документа, CSS-ошибки и русская типографика.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel" id="beauty" aria-labelledby="beauty-title">
+        <div class="panel__header">
+          <p class="eyebrow">Задание 07</p>
+          <h2 id="beauty-title">Кнопка и чекбокс</h2>
+        </div>
+
+        <div class="beauty-stack">
+          <button class="glass-button" type="button">Кнопка</button>
+
+          <label class="toggle-switch">
+            <input type="checkbox">
+            <span class="toggle-switch__body">
+              <span class="toggle-switch__ball"></span>
+            </span>
+          </label>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
